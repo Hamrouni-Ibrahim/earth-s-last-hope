@@ -157,7 +157,7 @@ void init_menu4(Menu4 *game) {
     // Charger les boutons
     //printf("Loading button images...\n");
     game->button[0] = IMG_Load("images/confirm1.png");
-    game->button[1] = IMG_Load("images/confirm 2.png");
+    game->button[1] = IMG_Load("images/confirm2.png");
     game->button2[0] = IMG_Load("images/buttonquiter 2(1).png");
     game->button2[1] = IMG_Load("images/buttonquitter1(1).png");
     game->button3[0] = IMG_Load("images/back11.png");
@@ -509,7 +509,7 @@ void affichage1(SDL_Event* event, int* quitter,Menu5 *m) {
 int isHover1(SDL_Rect* posobj, int x, int y, Mix_Chunk *op) {
     if (x >= posobj->x && x <= posobj->x + posobj->w &&
         y >= posobj->y && y <= posobj->y + posobj->h) {
-        Mix_PlayChannel(-1,op,0)
+        Mix_PlayChannel(-1,op,0);
         return 1;
     }
     return 0;
@@ -682,7 +682,7 @@ void handle_menu6(SDL_Event * event,int *quitter, Menu6 *opt,Menu1 *m,SDL_Surfac
                         opt->volume -= 10;
                         if (opt->volume < 0) opt->volume = 0;
                         Mix_Volume(-1,opt->volume);
-                        Mix_Vo
+                       
                     } else if (survol_plein_ecran) {
                         Mix_PlayChannel(-1, opt->son_clic, 0);
                         opt->plein_ecran = 1;
