@@ -996,7 +996,7 @@ void afficher_menu4(Menu4 *game, SDL_Surface *ecran) {
         }
 
         // Position de la zone de texte
-        game->textarea.x = 160;
+        game->textarea.x = 320;
         game->textarea.y = 80;
         game->textarea.w = 80;
         game->textarea.h = 80;
@@ -1019,7 +1019,7 @@ void afficher_menu4(Menu4 *game, SDL_Surface *ecran) {
             if (!inputSurface) {
                 //printf("Failed to render user input text: %s\n", TTF_GetError());
             } else {
-                SDL_Rect inputPosition = {240, 192};
+                SDL_Rect inputPosition = {340, 300};
                 if (SDL_BlitSurface(inputSurface, NULL, ecran, &inputPosition) < 0) {
                     //printf("Error blitting user input: %s\n", SDL_GetError());
                 } else {
